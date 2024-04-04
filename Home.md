@@ -19,9 +19,9 @@ Linxdot fladh image tool (only running in windows environment.):
 
 https://linxdot-opensource.v7idea.com/sdk/Linxdot-Factory-tool-Installer.zip
 
-linxdot opensource image file(current version is 1.0.1): 
+linxdot opensource image file(current version is 1.0.2): 
 
-https://linxdot-opensource.v7idea.com/images/linxdot-opensource-image-1.0.1.tar.gz
+https://linxdot-opensource.v7idea.com/images/linxdot-opensource-image-1.0.2.tar.gz
 
 Once you have flash the image and please plug the network cables to the hotspot, then power on the hotspot. Check the IP of the hotspot in your router dashboard. Please use SSH to connect to the hotspot. The default user is:
 
